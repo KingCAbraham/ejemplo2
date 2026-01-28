@@ -1,0 +1,55 @@
+<div id="vehiculos">
+  <div class="card-h"><span class="dot"></span> REGISTRO DE VEHÍCULOS</div>
+
+  <form class="form" (ngSubmit)="addVehiculo()">
+    <div class="form-grid">
+      <label class="field">
+        Marca
+        <input type="text" [(ngModel)]="marca" name="marca" />
+      </label>
+
+      <label class="field">
+        Modelo
+        <input type="text" [(ngModel)]="modelo" name="modelo" />
+      </label>
+
+      <label class="field">
+        Año
+        <input type="number" [(ngModel)]="anio" name="anio" />
+      </label>
+
+      <label class="field">
+        Placas
+        <input type="text" [(ngModel)]="placas" name="placas" />
+      </label>
+
+      <label class="field">
+        Estado
+        <select [(ngModel)]="estado" name="estado">
+          <option>Apagado</option>
+          <option>Encendido</option>
+          <option>Mantenimiento</option>
+        </select>
+      </label>
+    </div>
+
+    <button class="btn primary" type="submit">Guardar Vehículo</button>
+  </form>
+
+  <hr class="sep" />
+
+  <div class="card-h"><span class="dot"></span> VEHÍCULOS REGISTRADOS</div>
+
+  <div class="list">
+    @for (v of nuevosVehiculos; track $index) {
+      <div class="item">
+        <strong>{{ $index + 1 }}.</strong>
+        {{ v.marca }} {{ v.modelo }} ({{ v.anio }})
+        | Placas: {{ v.placas }}
+        | <span class="badge" [class.ok]="v.estado === 'Encendido'" [class.off]="v.estado === 'Apagado'">
+            {{ v.estado }}
+          </span>
+      </div>
+    }
+  </div>
+</div>

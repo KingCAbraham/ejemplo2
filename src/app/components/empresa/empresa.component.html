@@ -1,0 +1,18 @@
+<section class="card">
+  <h2>🏢 Empresa</h2>
+
+  <p><strong>Nombre:</strong> {{ nombre }}</p>
+  <p><strong>Giro:</strong> {{ giro }}</p>
+  <p><strong>Teléfono:</strong> {{ telefono }}</p>
+
+  <p>
+    <strong>Estatus:</strong>
+    <span class="badge" [class.on]="activa" [class.off]="!activa">
+      {{ activa ? 'Activa ✅' : 'Inactiva ❌' }}
+    </span>
+  </p>
+
+  <button (click)="toggleActiva()">
+    {{ activa ? 'Desactivar' : 'Activar' }}
+  </button>
+</section>

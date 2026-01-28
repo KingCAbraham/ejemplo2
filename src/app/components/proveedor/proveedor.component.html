@@ -1,0 +1,21 @@
+<section class="card">
+  <h2>📦 Proveedores</h2>
+
+  <ul>
+    <li *ngFor="let p of proveedores; let i = index" class="item">
+      <div>
+        <strong>{{ p.nombre }}</strong>
+        <small>Tel: {{ p.telefono }}</small>
+      </div>
+
+      <div class="estado">
+        <span class="badge" [class.on]="p.activo" [class.off]="!p.activo">
+          {{ p.activo ? 'Activo ✅' : 'Inactivo ❌' }}
+        </span>
+        <button (click)="toggle(i)">Cambiar</button>
+      </div>
+    </li>
+  </ul>
+
+  <button class="full" (click)="activarTodos()">Activar todos</button>
+</section>

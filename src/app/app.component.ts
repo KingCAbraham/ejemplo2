@@ -1,12 +1,18 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { ProductoComponent } from './components/producto/producto.component';
+import { titleConfig, descriptionConfig, urlConfig } from './models/config';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [ProductoComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'ejemplo2';
+  title = 'Este es mi segundo proyecto en Angular: Carlos Chavez';
+
+  titleConfig = titleConfig;
+  descriptionConfig = descriptionConfig;
+  urlConfig = urlConfig;
 }

@@ -1,0 +1,10 @@
+.card { border: 1px solid #ddd; border-radius: 12px; padding: 12px; margin: 12px 0; }
+ul { padding-left: 18px; }
+.item { display: flex; justify-content: space-between; align-items: center; margin: 8px 0; gap: 10px; }
+.estado { display: flex; align-items: center; gap: 10px; }
+.badge { padding: 3px 10px; border-radius: 999px; font-weight: 600; }
+.on { background: #e7f8ee; }
+.off { background: #fde8e8; }
+button { padding: 6px 10px; cursor: pointer; }
+.full { margin-top: 10px; width: 100%; padding: 8px 12px; }
+small { display: block; opacity: 0.75; }

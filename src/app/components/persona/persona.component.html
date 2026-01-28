@@ -1,0 +1,13 @@
+<section class="card">
+  <h2>👤 Persona</h2>
+
+  <p><strong>Nombre:</strong> {{ nombre }}</p>
+  <p><strong>Edad:</strong> {{ edad }}</p>
+
+  <div class="botones">
+    <button (click)="saludar()">Saludar</button>
+    <button (click)="limpiar()">Limpiar</button>
+  </div>
+
+  <p class="msg" *ngIf="mensaje">{{ mensaje }}</p>
+</section>
